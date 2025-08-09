@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java : La Fondation des Systèmes d'Entreprise</title>
+    <!-- Inclut Tailwind CSS pour un style moderne et réactif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Couleur de fond légère */
+        }
+        /* Style pour les cartes interactives */
+        .interactive-card {
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .interactive-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        /* Style pour le modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 50;
+        }
+        .modal-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            max-width: 90%;
+            max-height: 90%;
+            overflow-y: auto;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <!-- Conteneur principal avec un maximum de largeur et centré -->
+    <div class="container mx-auto p-4 md:p-8">
+
+        <!-- En-tête principal -->
+        <header class="text-center mb-12 p-8 rounded-xl shadow-lg bg-gradient-to-r from-red-600 to-orange-600 text-white">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-2">Java</h1>
+            <p class="text-xl md:text-2xl font-semibold">La Fondation des Systèmes d'Entreprise</p>
+        </header>
+
+        <!-- Introduction -->
+        <section class="mb-12 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">Pourquoi se former à ce langage de programmation ?</h2>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto">
+                Java est un langage puissant et mature, pilier des applications d'entreprise, du développement mobile (Android) et des systèmes de grande envergure, reconnu pour sa robustesse et sa sécurité.
+            </p>
+        </section>
+
+        <!-- Section popularité -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <!-- Pilier de l'entreprise -->
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold mb-2">Pilier de l'entreprise</h3>
+                <div class="flex items-center space-x-4">
+                    <span class="text-6xl font-black text-orange-600">🏛️</span>
+                    <p class="text-lg">
+                        Java est le langage de choix pour les applications d'entreprise complexes, les systèmes bancaires, les serveurs web et les services cloud, garantissant stabilité et performance.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Java face à la concurrence -->
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold mb-2">Java face à la concurrence</h3>
+                <p class="text-lg">
+                    Bien que de nouveaux langages émergent, Java maintient sa position de leader dans les systèmes critiques et les grandes infrastructures, grâce à sa fiabilité et son immense écosystème.
+                </p>
+            </div>
+        </section>
+
+        <!-- Les avantages clés de Java -->
+        <section class="mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Les Avantages Clés de Java</h2>
+            <p class="text-center text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+                Java doit son succès à une combinaison unique de caractéristiques qui le rendent puissant, fiable et sécurisé.
+            </p>
+
+            <!-- Grille des avantages interactifs -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Portabilité -->
+                <div class="interactive-card bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center"
+                    data-modal-title="Portabilité"
+                    data-modal-content="<p>Grâce à la Machine Virtuelle Java (JVM), le code Java peut s'exécuter sur n'importe quelle plateforme (Windows, macOS, Linux) sans avoir besoin d'être re-compilé. C'est le principe du 'Write Once, Run Anywhere' (écrire une fois, exécuter partout).</p>">
+                    <span class="text-4xl mb-4">🌍</span>
+                    <h4 class="text-lg font-bold mb-2">Portabilité</h4>
+                    <p>
+                        Le code Java fonctionne sur n'importe quel système d'exploitation grâce à la JVM.
+                    </p>
+                </div>
+                <!-- Robustesse et Sécurité -->
+                <div class="interactive-card bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center"
+                    data-modal-title="Robustesse et Sécurité"
+                    data-modal-content="<p>Java est un langage fortement typé, ce qui réduit les erreurs. Il inclut un ramasse-miettes automatique (Garbage Collector) qui gère la mémoire, prévenant les fuites et les bugs courants. Son système de sécurité est également très avancé, ce qui en fait un choix privilégié pour les applications critiques.</p>">
+                    <span class="text-4xl mb-4">🛡️</span>
+                    <h4 class="text-lg font-bold mb-2">Robustesse et Sécurité</h4>
+                    <p>
+                        Un langage fiable, avec une gestion de la mémoire automatique et une sécurité renforcée.
+                    </p>
+                </div>
+                <!-- Orienté Objet -->
+                <div class="interactive-card bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center"
+                    data-modal-title="Orienté Objet Pur"
+                    data-modal-content="<p>Java est un langage entièrement orienté objet, ce qui encourage une approche modulaire et réutilisable. Les concepts de classes, d'objets, d'héritage et de polymorphisme sont au cœur du langage, rendant le code plus facile à maintenir et à faire évoluer.</p>">
+                    <span class="text-4xl mb-4">📦</span>
+                    <h4 class="text-lg font-bold mb-2">Orienté Objet Pur</h4>
+                    <p>
+                        Une conception claire et modulaire qui facilite la gestion de projets complexes.
+                    </p>
+                </div>
+                <!-- Vaste Écosystème -->
+                <div class="interactive-card bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center"
+                    data-modal-title="Vaste Écosystème"
+                    data-modal-content="<p>Java bénéficie d'un écosystème massif de bibliothèques, de frameworks (comme Spring) et d'outils de développement. Le JDK (Java Development Kit) fournit une base solide pour tous les types de projets, du web au mobile en passant par l'IoT.</p>">
+                    <span class="text-4xl mb-4">📚</span>
+                    <h4 class="text-lg font-bold mb-2">Vaste Écosystème</h4>
+                    <p>
+                        Une richesse d'outils et de bibliothèques qui simplifient le développement.
+                    </p>
+                </div>
+                <!-- Performance -->
+                <div class="interactive-card bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center"
+                    data-modal-title="Performance"
+                    data-modal-content="<p>Grâce à sa compilation Just-In-Time (JIT), le code Java est optimisé dynamiquement pendant l'exécution. Cela lui confère une vitesse d'exécution élevée, comparable à celle des langages compilés comme C++ pour de nombreuses applications.</p>">
+                    <span class="text-4xl mb-4">🚀</span>
+                    <h4 class="text-lg font-bold mb-2">Performance</h4>
+                    <p>
+                        La compilation JIT garantit une exécution rapide et optimisée du code.
+                    </p>
+                </div>
+                <!-- Multi-threading -->
+                <div class="interactive-card bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center"
+                    data-modal-title="Multi-threading"
+                    data-modal-content="<p>Java a été conçu avec la gestion du multi-threading intégrée dès le départ. Cela permet aux développeurs de créer facilement des applications qui exécutent plusieurs tâches en parallèle, ce qui est crucial pour les applications performantes et réactives.</p>">
+                    <span class="text-4xl mb-4">🔄</span>
+                    <h4 class="text-lg font-bold mb-2">Multi-threading</h4>
+                    <p>
+                        Gère les tâches parallèles de manière native, idéal pour les applications complexes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- L'écosystème du Développement Java -->
+        <section class="mb-12 bg-gray-200 p-8 rounded-xl shadow-lg">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">L'Écosystème du Développement Java</h2>
+            <p class="text-center text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+                Java est soutenu par un ensemble d'outils puissants qui facilitent la création d'applications.
+            </p>
+            <div class="flex flex-wrap justify-center items-center gap-6">
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Spring Framework"
+                    data-modal-content="<p>Le framework le plus populaire pour le développement d'applications d'entreprise en Java. Il offre des solutions complètes pour l'injection de dépendances, le routage web et la sécurité, simplifiant la création d'applications robustes.</p>">
+                    Spring
+                </div>
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Hibernate"
+                    data-modal-content="<p>Un framework ORM (Object-Relational Mapping) qui permet de faire le lien entre le code Java et les bases de données relationnelles. Il simplifie grandement la persistance des données et la gestion des requêtes SQL.</p>">
+                    Hibernate
+                </div>
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Android SDK"
+                    data-modal-content="<p>Le kit de développement officiel pour créer des applications Android. Bien que Kotlin soit devenu un langage majeur, de nombreuses applications existantes sont écrites en Java et le SDK reste un outil fondamental.</p>">
+                    Android SDK
+                </div>
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Apache Maven"
+                    data-modal-content="<p>Un outil de gestion de projets et de compilation. Il permet de gérer les dépendances (bibliothèques externes) et d'automatiser le processus de construction des applications Java. C'est un standard de l'industrie.</p>">
+                    Maven
+                </div>
+            </div>
+        </section>
+
+        <!-- Comment Apprendre Java ? -->
+        <section class="mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Comment Apprendre Java ?</h2>
+            <p class="text-center text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+                L'apprentissage de Java se fait souvent avec des environnements de développement intégrés (IDE) puissants.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Voie 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center">
+                    <h3 class="text-xl font-bold mb-2">Voie 1 : L'Éditeur de Texte</h3>
+                    <p class="text-base mb-4">
+                        Cette approche est utile pour les bases, mais le développement professionnel se fait généralement avec un IDE complet.
+                    </p>
+                    <div class="text-left w-full space-y-2">
+                        <div class="flex items-center">
+                            <span class="mr-2 text-orange-600">↓</span>
+                            <span><strong>Outils populaires :</strong> <a href="https://code.visualstudio.com/" target="_blank" class="text-orange-600 hover:underline">VS Code</a>, <a href="https://www.sublimetext.com/" target="_blank" class="text-orange-600 hover:underline">Sublime Text</a></span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Voie 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center">
+                    <h3 class="text-xl font-bold mb-2">Voie 2 : L'IDE Spécialisé</h3>
+                    <p class="text-base mb-4">
+                        Les IDE sont indispensables pour la productivité en Java, offrant des fonctionnalités de complétion, de débogage et de gestion de projet avancées.
+                    </p>
+                    <div class="text-left w-full space-y-2">
+                        <div class="flex items-center">
+                            <span class="mr-2 text-orange-600">↓</span>
+                            <span><strong>Outils populaires :</strong> <a href="https://www.jetbrains.com/idea/" target="_blank" class="text-orange-600 hover:underline">IntelliJ IDEA</a>, <a href="https://www.eclipse.org/" target="_blank" class="text-orange-600 hover:underline">Eclipse</a>, <a href="https://netbeans.apache.org/" target="_blank" class="text-orange-600 hover:underline">NetBeans</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Un Passeport pour la Carrière -->
+        <section class="mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Un Passeport pour la Carrière</h2>
+            <p class="text-center text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+                La maîtrise de Java ouvre des portes dans les plus grandes entreprises et les secteurs de la finance, du cloud et de l'IoT.
+            </p>
+            <div class="flex flex-wrap justify-center items-center gap-8">
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Google"
+                    data-modal-content="<p>Google a utilisé Java pour construire une grande partie d'Android et continue de l'utiliser pour ses applications et services. L'entreprise est un acteur majeur dans la communauté Java.</p>">
+                    Google
+                </div>
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Amazon"
+                    data-modal-content="<p>Amazon utilise Java massivement dans son infrastructure de commerce électronique et pour de nombreux services AWS. Sa fiabilité et sa scalabilité sont essentielles pour le succès d'Amazon.</p>">
+                    Amazon
+                </div>
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Netflix"
+                    data-modal-content="<p>Netflix utilise Java pour son backend et ses microservices pour garantir des performances élevées et une haute disponibilité. Le langage est au cœur de son infrastructure de streaming.</p>">
+                    Netflix
+                </div>
+                <div class="interactive-card bg-white p-4 rounded-full shadow-md text-sm font-semibold"
+                    data-modal-title="Spotify"
+                    data-modal-content="<p>Le backend de Spotify est majoritairement écrit en Java. Le langage a permis de gérer la complexité de son catalogue musical et de son système de recommandations à grande échelle.</p>">
+                    Spotify
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Glossaire -->
+        <section class="mb-12 bg-gray-200 p-8 rounded-xl shadow-lg">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Glossaire des Acronymes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JVM</h4>
+                    <p class="text-sm">Java Virtual Machine. L'environnement d'exécution qui permet au code Java de fonctionner sur n'importe quel système.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JDK</h4>
+                    <p class="text-sm">Java Development Kit. Le kit complet pour les développeurs, incluant la JRE, le compilateur, et d'autres outils.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JRE</h4>
+                    <p class="text-sm">Java Runtime Environment. L'environnement nécessaire pour exécuter des applications Java.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JIT</h4>
+                    <p class="text-sm">Just-In-Time. Une technique de compilation qui convertit le bytecode en code machine pendant l'exécution pour une meilleure performance.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">ORM</h4>
+                    <p class="text-sm">Object-Relational Mapping. Une technique qui lie les objets d'une application (Java) à des données dans une base de données relationnelle.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">IDE</h4>
+                    <p class="text-sm">Integrated Development Environment. Un logiciel qui combine un éditeur, un débogueur et d'autres outils pour faciliter le développement.</p>
+                </div>
+                 <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JSE</h4>
+                    <p class="text-sm">Java Standard Edition. La version de base de la plateforme Java, pour les applications de bureau et les serveurs.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JEE</h4>
+                    <p class="text-sm">Java Enterprise Edition. L'édition pour les applications d'entreprise et les serveurs d'applications.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">JPA</h4>
+                    <p class="text-sm">Java Persistence API. La spécification standard de Java pour l'ORM, implémentée par Hibernate.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">AOT</h4>
+                    <p class="text-sm">Ahead-Of-Time. Une compilation qui convertit le code en code machine avant l'exécution, offrant des performances optimales dès le démarrage.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">IoC</h4>
+                    <p class="text-sm">Inversion of Control. Un principe de conception où le framework gère le flux de contrôle d'une application.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">DI</h4>
+                    <p class="text-sm">Dependency Injection. Un pattern de conception qui implémente l'IoC, où les dépendances d'un objet sont fournies par une source externe.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">EJB</h4>
+                    <p class="text-sm">Enterprise JavaBeans. Un composant côté serveur pour le développement d'applications distribuées.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">GC</h4>
+                    <p class="text-sm">Garbage Collector. Le mécanisme de gestion automatique de la mémoire en Java.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">REST</h4>
+                    <p class="text-sm">Representational State Transfer. Un style d'architecture pour le développement de services web.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">SOAP</h4>
+                    <p class="text-sm">Simple Object Access Protocol. Un protocole pour échanger des informations structurées dans l'implémentation de services web.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">API</h4>
+                    <p class="text-sm">Application Programming Interface. Une interface qui permet à deux logiciels de communiquer entre eux.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">POJO</h4>
+                    <p class="text-sm">Plain Old Java Object. Un objet Java simple et basique, sans les complexités des frameworks.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">OOP</h4>
+                    <p class="text-sm">Object-Oriented Programming. Le paradigme de programmation orienté objet.</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md">
+                    <h4 class="font-bold">MVC</h4>
+                    <p class="text-sm">Model-View-Controller. Un modèle d'architecture logicielle pour le développement d'interfaces utilisateur.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pied de page -->
+        <footer class="text-center text-gray-500 mt-12 p-4 border-t border-gray-300">
+            <p class="text-sm">Infographie conçue pour explorer les fondamentaux et l'impact de Java.</p>
+        </footer>
+
+    </div>
+
+    <!-- Modal pour afficher les informations détaillées -->
+    <div id="info-modal" class="modal-overlay hidden">
+        <div class="modal-content text-center">
+            <h3 id="modal-title" class="text-2xl font-bold mb-4 text-orange-600"></h3>
+            <div id="modal-content" class="text-base text-gray-700"></div>
+            <button id="close-modal" class="mt-6 px-4 py-2 bg-orange-600 text-white rounded-md shadow-md hover:bg-orange-700 transition">Fermer</button>
+        </div>
+    </div>
+
+    <!-- Script pour la gestion de l'interactivité -->
+    <script>
+        // Attend que le contenu du DOM soit entièrement chargé avant d'exécuter le script
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('info-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalContent = document.getElementById('modal-content');
+            const closeModalBtn = document.getElementById('close-modal');
+            const interactiveCards = document.querySelectorAll('.interactive-card');
+            const modalOverlay = document.querySelector('.modal-overlay');
+
+            // Fonction pour ouvrir le modal
+            const openModal = (title, content) => {
+                modalTitle.textContent = title;
+                modalContent.innerHTML = content;
+                modal.classList.remove('hidden');
+            };
+
+            // Fonction pour fermer le modal
+            const closeModal = () => {
+                modal.classList.add('hidden');
+            };
+
+            // Écouteur d'événements pour toutes les cartes interactives
+            interactiveCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const title = card.dataset.modalTitle;
+                    const content = card.dataset.modalContent;
+                    openModal(title, content);
+                });
+            });
+
+            // Écouteur d'événements pour le bouton de fermeture
+            closeModalBtn.addEventListener('click', closeModal);
+
+            // Écouteur d'événements pour fermer le modal en cliquant sur l'arrière-plan
+            modalOverlay.addEventListener('click', (e) => {
+                if (e.target === modalOverlay) {
+                    closeModal();
+                }
+                });
+
+                // Gère la fermeture avec la touche Échap
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                        closeModal();
+                    }
+                });
+            });
+        </script>
+    </body>
+</html>
